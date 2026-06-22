@@ -14,7 +14,7 @@ This package automatically supports both the traditional **binary TCP API** (por
 
 ```yaml
 dependencies:
-  mikrotik_api: ^1.0.0
+  mikrotik_api: ^1.1.0
 ```
 
 ## Usage
@@ -47,7 +47,7 @@ If you are managing remote MikroTik routers over the internet, you should never 
 
 ```yaml
 dependencies:
-  mikrotik_api: ^1.0.0
+  mikrotik_api: ^1.1.0
   wireguard_tunnel: ^1.0.0
 ```
 

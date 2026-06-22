@@ -1,3 +1,8 @@
+## 1.1.0
+
+- Regenerated typed API endpoints to support the latest RouterOS v7.23.1 OpenAPI schema.
+- Updated endpoints to reflect new and modified features in the REST API.
+
 ## 1.0.0
 
 - Initial stable release.

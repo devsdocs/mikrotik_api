@@ -3,7 +3,7 @@ description: >-
   A Dart client for MikroTik RouterOS — supports both the binary TCP API
   (port 8728/8729, all versions) and the REST API (HTTP/HTTPS, v7.1+),
   with version-aware backward-compatible handling.
-version: 1.0.0
+version: 1.1.0
 repository: https://github.com/devsdocs/mikrotik_api
 
 environment:
